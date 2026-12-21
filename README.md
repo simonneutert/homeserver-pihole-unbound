@@ -62,6 +62,12 @@ docker compose down
 
 Pi-hole configuration and blocklists are stored in `./etc-pihole`.
 
+## Set your blocklists
+
+As a starting point:
+
+- https://github.com/StevenBlack/hosts (README is full of hints)
+
 ## If a port is already in use
 
 Find the process listening on ports 53, 80, or 443:
